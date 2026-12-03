@@ -1,0 +1,75 @@
+@prefix uax41: <https://hiltonroscoe.com/ns/gufo/uax41#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/uax41#> a owl:Ontology ;
+    owl:imports <http://purl.org/nemo/gufo#> , <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-UAX 41 spine"@en ;
+    rdfs:comment """
+        Phase 1 spine. gUFO and markup are imported. No other ontology is imported.
+        No domain class is declared in this module.
+
+        Reference rows, before any axiom of a construct. The same rows are in
+        docs/clause-map.md.
+
+        gUFO. Import. http://purl.org/nemo/gufo#
+        markup. Import. https://hiltonroscoe.com/ns/gufo/markup#
+        Publication, formal language, constraint, violation, amends, and alignsWith
+        stay in that namespace. markup is the queue edge.
+
+        This annex. Revision 38, dated 2026-10-01, Unicode 18.0.0.
+        The pin is references/tr41-38.html. The undated latest URL is not the pin.
+        The previous revision, tr41-36, is not the pin.
+        No corrigendum of revision 38 is pinned.
+        The annex is a bibliography. It defines no formal language and states no
+        implementation conformance rule, so it is not a markup:HostSpecification.
+        uax41:annex41 is an individual of markup:NormativePublication.
+
+        The Unicode Standard, Version 18.0.0, the version of which this annex is
+        a part. T4. uax41:unicodeStandard1800 is markup:ReferencedPublication.
+        Not an import.
+
+        UAX #15, catalog key UAX15. The entry names a latest locator and the
+        Unicode 18.0.0 revision. T2. gufo-uax15-norm models revision 58,
+        2026-08-12, Unicode 18.0.0. Citation record in ontology/references.ttl.
+        The spine does not import https://hiltonroscoe.com/ns/gufo/uax15#.
+        A catalog key is not a normalization form.
+
+        Character Model for the World Wide Web 1.0: Fundamentals, catalog key
+        CharMod. The entry names the W3C Recommendation at the undated latest URL.
+        T2. gufo-charmod models the Recommendation of 15 February 2005.
+        Not an import.
+
+        XML 1.0 Fifth Edition, catalog key XML, at the undated latest URL.
+        T2. gufo-xml1.0 models the Fifth Edition of 26 November 2008.
+        Not an import. The key is not an XML document or element.
+
+        HTML 5.2, CSS Writing Modes Level 3, ISO/IEC 10646:2020, ISO 15924:2004,
+        ISO/IEC 19757-2:2008, JIS X 4051:2004, KS X 1026-1:2007, and the IDNA2008
+        RFC cluster. T4. No ontology is imported.
+        uax41:isoIec10646 is markup:InternationalStandard and
+        markup:ReferencedPublication. The catalog key ISO10646 is not that publication.
+
+        Every other catalog key. T4. Each key is a uax41:CommonReference in
+        ontology/common-references.ttl. No class of the cited work is declared
+        in this namespace.
+
+        T1 matches nothing. Grove, XDM, functions, and serialization are not
+        this annex. No markup:alignsWith.
+        ontology/references.ttl is not part of the reasoned graph, so this spine
+        does not import https://hiltonroscoe.com/ns/gufo/citation#.
+
+        Follow gufo-harness/docs/gufo-use-rules.md. Do not paste specification text.
+        uax41:specQuote is declared for local fidelity checks and must stay unused.
+        Clause numbers use https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber, declared below.
+    """@en .
+
+uax41:specQuote a owl:AnnotationProperty ;
+    rdfs:label "specification quotation"@en ;
+    rdfs:comment "Local fidelity annotation. Committed files contain zero triples of this property."@en .
+
+# Shared coverage vocabulary. Declared here so this module is OWL 2 DL.
+# This module does not import https://hiltonroscoe.com/ns/gufo/coverage#.
+cov:clauseNumber a owl:AnnotationProperty .

@@ -1,0 +1,6 @@
+{
+  "title": "UAX 41",
+  "modules": {
+    "foundational": "foundational.ttl"
+  }
+}
