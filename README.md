@@ -10,6 +10,18 @@ UAX #41 revision 38, dated 2026-10-01, Unicode 18.0.0. The pinned copy is `refer
 
 The annex is a bibliography. The domain module is the closed catalog of 142 citation keys under the three numbered headings. Definitions in the Turtle are original wording. `uax41:specQuote` is declared and unused.
 
+## Event-B
+
+Revision 38 has no behavioral feature. This repository has no Camille text, no Event-B coverage registry, and no Rodin save.
+
+The reading is the pinned file `references/tr41-38.html`, not only the Turtle. The three numbered sections are bibliography tables. A citation key is one member of a closed enumeration. `uax41:listedUnder` is not functional, because an entry may be listed under more than one heading, and this edition lists each key once. That is true of the individuals with no state before the sentence and no state after it. It stays in `ontology/common-references.ttl`.
+
+Summary, status, and the copyright notice are front matter. They name no event of this annex, no enabling condition, and no after-state. The status text says that a Unicode Standard Annex is part of the Unicode Standard and that the Standard may require conformance when its Conformance chapter says so. That sentence points at another document. This spine imports only gUFO and markup, and the sentence does not choose an after-state.
+
+Processes named inside bibliography entries, including normalization and bidirectional resolution, belong to the cited publications. A machine may use a class from another ontology only when this ontology imports that ontology. Those ontologies are citations, not imports.
+
+No proofs remain, because there is no machine.
+
 ## Gate
 
 ```powershell
