@@ -1,0 +1,12 @@
+FILE references/tr41-38.html
+SECTIONS
+unicode-standard-annex-41		Unicode® Standard Annex #41
+common-references-for-unicode-standard-annexes		Common References for Unicode Standard Annexes
+summary	common-references-for-unicode-standard-annexes	Summary
+status	common-references-for-unicode-standard-annexes	Status
+contents	common-references-for-unicode-standard-annexes	Contents
+1-references-to-publications-by-the-unicode-consortium	common-references-for-unicode-standard-annexes	1  References to Publications by the Unicode Consortium 
+2-references-to-other-standards	common-references-for-unicode-standard-annexes	2  References to Other Standards 
+3-other-references	common-references-for-unicode-standard-annexes	3  Other References 
+PRODUCTIONS
+PROVISIONS

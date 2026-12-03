@@ -1,0 +1,26 @@
+@prefix uax41: <https://hiltonroscoe.com/ns/gufo/uax41#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/uax41#foundational-abox> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/uax41#> , <http://purl.org/nemo/gufo#> ;
+    dc:title "gUFO-UAX 41 spine examples"@en ;
+    rdfs:comment """
+        Phase 1 A-box. Publication individuals only. No domain class.
+        The catalog keys are in ontology/common-references-abox.ttl.
+        These publications are not catalog keys.
+    """@en .
+
+uax41:annex41 a markup:NormativePublication ;
+    rdfs:label "UAX #41"@en ;
+    rdfs:comment "Unicode Standard Annex #41, revision 38, dated 2026-10-01, part of Unicode 18.0.0. The pinned file is references/tr41-38.html. The undated latest URL is not this edition. No corrigendum of this revision is pinned. The annex is a bibliography, not a host specification."@en .
+
+uax41:unicodeStandard1800 a markup:ReferencedPublication ;
+    rdfs:label "The Unicode Standard, Version 18.0.0"@en ;
+    rdfs:comment "The version of the Unicode Standard of which this annex is a part. No ontology models that version. Not an import."@en .
+
+uax41:isoIec10646 a markup:InternationalStandard , markup:ReferencedPublication ;
+    rdfs:label "ISO/IEC 10646:2020"@en ;
+    rdfs:comment "The sixth edition of ISO/IEC 10646, the publication named by catalog key ISO10646. No ontology models that edition. The catalog key is a common reference, not this publication."@en .

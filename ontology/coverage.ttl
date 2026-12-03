@@ -1,0 +1,24 @@
+@prefix uax41: <https://hiltonroscoe.com/ns/gufo/uax41#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/uax41#coverage> a owl:Ontology ;
+    dc:title "gUFO-UAX 41 clause coverage"@en ;
+    rdfs:comment "One registry entry per manifest leaf. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology."@en .
+
+uax41:Coverage-1-references-to-publications-by-the-unicode-consortium a cov:ClauseCoverage ;
+    cov:clauseNumber "1-references-to-publications-by-the-unicode-consortium" ;
+    cov:status "encoded" ;
+    cov:addressedBy uax41:CommonReference .
+
+uax41:Coverage-2-references-to-other-standards a cov:ClauseCoverage ;
+    cov:clauseNumber "2-references-to-other-standards" ;
+    cov:status "encoded" ;
+    cov:addressedBy uax41:CommonReference .
+
+uax41:Coverage-3-other-references a cov:ClauseCoverage ;
+    cov:clauseNumber "3-other-references" ;
+    cov:status "encoded" ;
+    cov:addressedBy uax41:CommonReference .

@@ -1,0 +1,875 @@
+@prefix uax41: <https://hiltonroscoe.com/ns/gufo/uax41#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/uax41#common-references-abox> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/uax41#common-references> ;
+    dc:title "gUFO-UAX 41 common-reference individuals"@en ;
+    rdfs:comment "Phase 2 A-box. One individual per citation key of revision 38, and the three headings."@en .
+
+uax41:headingConsortium a uax41:ReferenceHeading , gufo:AbstractIndividual ;
+    rdfs:label "1 References to Publications by the Unicode Consortium"@en .
+
+uax41:headingOtherStandards a uax41:ReferenceHeading , gufo:AbstractIndividual ;
+    rdfs:label "2 References to Other Standards"@en .
+
+uax41:headingOther a uax41:ReferenceHeading , gufo:AbstractIndividual ;
+    rdfs:label "3 Other References"@en .
+
+uax41:Blocks a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Blocks"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Charts a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Charts"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Charts14 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Charts14"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Charts15 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Charts15"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Charts29 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Charts29"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:CJKRadicals a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "CJKRadicals"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:CLDR a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "CLDR"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Code9 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Code9"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Code14 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Code14"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Corrections a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Corrections"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Corrigendum1 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Corrigendum1"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Corrigendum2 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Corrigendum2"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Corrigendum3 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Corrigendum3"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Corrigendum4 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Corrigendum4"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Corrigendum5 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Corrigendum5"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Corrigendum6 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Corrigendum6"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Corrigendum7 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Corrigendum7"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Corrigendum8 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Corrigendum8"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Corrigendum9 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Corrigendum9"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Data9 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Data9"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Data11 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Data11"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Data14 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Data14"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Data14Derived a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Data14Derived"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Data24 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Data24"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Data34 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Data34"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Data45 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Data45"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Data50 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Data50"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Data51 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Data51"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:DataProv a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "DataProv"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Demo9 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Demo9"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Props a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Props"@en ;
+    rdfs:comment "Citation token Props. The entry visible label is DerivedBIDI."@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:EquivalentUnifiedIdeograph a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "EquivalentUnifiedIdeograph"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Errata a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Errata"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Exclusions a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Exclusions"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:FAQ a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "FAQ"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Feedback a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Feedback"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Glossary a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Glossary"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Glyphs45 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Glyphs45"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:HangulST a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "HangulST"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:NormProps a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "NormProps"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Policies a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Policies"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Props0 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Props0"@en ;
+    rdfs:comment "Citation token Props0. The entry visible label is Props."@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:PropValue a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "PropValue"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Reports a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Reports"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:RSChart45 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "RSChart45"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Stability a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Stability"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:StandardizedVariants a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "StandardizedVariants"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Tests9 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Tests9"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Tests14 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Tests14"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Tests15 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Tests15"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Tests29 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Tests29"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UAX9 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UAX9"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UAX11 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UAX11"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UAX14 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UAX14"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UAX15 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UAX15"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UAX24 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UAX24"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UAX29 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UAX29"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UAX31 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UAX31"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UAX34 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UAX34"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UAX38 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UAX38"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UAX41 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UAX41"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UAX42 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UAX42"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UAX44 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UAX44"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UAX45 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UAX45"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UAX50 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UAX50"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UAX53 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UAX53"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UAX57 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UAX57"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UAX60 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UAX60"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UCD a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UCD"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:Unicode3.0 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode3.0"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode3.1 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode3.1"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode3.2 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode3.2"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode4.0 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode4.0"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode4.0.1 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode4.0.1"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode4.1 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode4.1"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode5.0 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode5.0"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode5.1 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode5.1"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode5.2 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode5.2"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode6.0 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode6.0"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode6.1 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode6.1"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode6.2 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode6.2"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode6.3 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode6.3"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode7.0 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode7.0"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode8.0 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode8.0"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode9.0 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode9.0"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode10.0 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode10.0"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode11.0 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode11.0"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode12.0 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode12.0"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode12.1 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode12.1"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode13.0 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode13.0"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode14.0 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode14.0"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode15.0 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode15.0"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode15.1 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode15.1"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode16.0 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode16.0"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode17.0 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode17.0"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unicode18.0 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unicode18.0"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Unihan a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Unihan"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UTC a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTC"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTN5 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTN5"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTN43 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTN43"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTN45 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTN45"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTN50 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTN50"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTN54 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTN54"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTR17 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTR17"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTR23 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTR23"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTR25 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTR25"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTR33 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTR33"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTR36 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTR36"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTR53 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTR53"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTR54 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTR54"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTS6 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTS6"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTS10 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTS10"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UTS18 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTS18"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTS22 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTS22"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTS35 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTS35"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTS37 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTS37"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTS39 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTS39"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UTS46 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTS46"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UTS51 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTS51"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UTS55 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTS55"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UTS58 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTS58"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator true .
+
+uax41:UTS61 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UTS61"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator true ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Versions a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Versions"@en ;
+    uax41:listedUnder uax41:headingConsortium ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:ISO10646 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "ISO10646"@en ;
+    rdfs:comment "Citation token ISO10646. The entry visible label is 10646."@en ;
+    uax41:listedUnder uax41:headingOtherStandards ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:CharMod a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "CharMod"@en ;
+    uax41:listedUnder uax41:headingOtherStandards ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:CSS3Writing a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "CSS3Writing"@en ;
+    uax41:listedUnder uax41:headingOtherStandards ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:HTML5 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "HTML5"@en ;
+    uax41:listedUnder uax41:headingOtherStandards ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:IDNA2008 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "IDNA2008"@en ;
+    uax41:listedUnder uax41:headingOtherStandards ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:ISO15924 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "ISO15924"@en ;
+    uax41:listedUnder uax41:headingOtherStandards ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:ISO19757 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "ISO19757"@en ;
+    uax41:listedUnder uax41:headingOtherStandards ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:JIS a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "JIS"@en ;
+    uax41:listedUnder uax41:headingOtherStandards ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:KSX1026 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "KSX1026"@en ;
+    uax41:listedUnder uax41:headingOtherStandards ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:XML a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "XML"@en ;
+    uax41:listedUnder uax41:headingOtherStandards ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:CharLint a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "CharLint"@en ;
+    uax41:listedUnder uax41:headingOther ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:CharMatch a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "CharMatch"@en ;
+    uax41:listedUnder uax41:headingOther ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:CharNorm a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "CharNorm"@en ;
+    uax41:listedUnder uax41:headingOther ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:JLREQ a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "JLREQ"@en ;
+    uax41:listedUnder uax41:headingOther ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Knuth78 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Knuth78"@en ;
+    uax41:listedUnder uax41:headingOther ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:Suign98 a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "Suign98"@en ;
+    uax41:listedUnder uax41:headingOther ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:TeX a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "TeX"@en ;
+    rdfs:comment "Citation token TeX. The entry visible label is TEX."@en ;
+    uax41:listedUnder uax41:headingOther ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
+
+uax41:UnicodeXML a uax41:CommonReference , gufo:AbstractIndividual ;
+    rdfs:label "UnicodeXML"@en ;
+    uax41:listedUnder uax41:headingOther ;
+    uax41:namesLatestLocator false ;
+    uax41:namesUnicode18Locator false .
