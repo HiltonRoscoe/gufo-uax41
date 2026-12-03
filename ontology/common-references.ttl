@@ -1,0 +1,370 @@
+@prefix uax41: <https://hiltonroscoe.com/ns/gufo/uax41#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# Reference rows, before any axiom. The same rows are in docs/clause-map.md.
+# gUFO and markup are imported through the spine. No other ontology is imported.
+# A bibliographic key is not a normalization form, an XML element, or a
+# character-model class. No markup:alignsWith.
+# T2 records for UAX #15, Charmod, and XML 1.0 are in ontology/references.ttl.
+# That file is not loaded here, and this module does not import
+# https://hiltonroscoe.com/ns/gufo/citation# or those ontologies.
+# T4 for every other catalog key, for the Unicode Standard Version 18.0.0,
+# and for ISO/IEC 10646:2020. The publication individuals are in the spine A-box.
+# Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.
+# A key is not a gufo:Object, not a quality, not a relator, and not an event.
+<https://hiltonroscoe.com/ns/gufo/uax41#common-references> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/uax41#> ;
+    dc:title "gUFO-UAX 41 common references"@en ;
+    rdfs:comment "Phase 2. The closed catalog of revision 38. Two domain classes."@en .
+
+cov:clauseNumber a owl:AnnotationProperty .
+
+uax41:CommonReference a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "common reference"@en ;
+    rdfs:comment "A bibliographic key in the closed catalog of revision 38. The key is an abstract individual. It is not the publication the entry names, and it is not a gufo:Object. This edition lists 142 keys."@en ;
+    cov:clauseNumber "1-references-to-publications-by-the-unicode-consortium" ;
+    cov:clauseNumber "2-references-to-other-standards" ;
+    cov:clauseNumber "3-other-references" ;
+    owl:disjointWith uax41:ReferenceHeading , markup:NormativePublication ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:oneOf (
+        uax41:Blocks
+        uax41:Charts
+        uax41:Charts14
+        uax41:Charts15
+        uax41:Charts29
+        uax41:CJKRadicals
+        uax41:CLDR
+        uax41:Code9
+        uax41:Code14
+        uax41:Corrections
+        uax41:Corrigendum1
+        uax41:Corrigendum2
+        uax41:Corrigendum3
+        uax41:Corrigendum4
+        uax41:Corrigendum5
+        uax41:Corrigendum6
+        uax41:Corrigendum7
+        uax41:Corrigendum8
+        uax41:Corrigendum9
+        uax41:Data9
+        uax41:Data11
+        uax41:Data14
+        uax41:Data14Derived
+        uax41:Data24
+        uax41:Data34
+        uax41:Data45
+        uax41:Data50
+        uax41:Data51
+        uax41:DataProv
+        uax41:Demo9
+        uax41:Props
+        uax41:EquivalentUnifiedIdeograph
+        uax41:Errata
+        uax41:Exclusions
+        uax41:FAQ
+        uax41:Feedback
+        uax41:Glossary
+        uax41:Glyphs45
+        uax41:HangulST
+        uax41:NormProps
+        uax41:Policies
+        uax41:Props0
+        uax41:PropValue
+        uax41:Reports
+        uax41:RSChart45
+        uax41:Stability
+        uax41:StandardizedVariants
+        uax41:Tests9
+        uax41:Tests14
+        uax41:Tests15
+        uax41:Tests29
+        uax41:UAX9
+        uax41:UAX11
+        uax41:UAX14
+        uax41:UAX15
+        uax41:UAX24
+        uax41:UAX29
+        uax41:UAX31
+        uax41:UAX34
+        uax41:UAX38
+        uax41:UAX41
+        uax41:UAX42
+        uax41:UAX44
+        uax41:UAX45
+        uax41:UAX50
+        uax41:UAX53
+        uax41:UAX57
+        uax41:UAX60
+        uax41:UCD
+        uax41:Unicode
+        uax41:Unicode3.0
+        uax41:Unicode3.1
+        uax41:Unicode3.2
+        uax41:Unicode4.0
+        uax41:Unicode4.0.1
+        uax41:Unicode4.1
+        uax41:Unicode5.0
+        uax41:Unicode5.1
+        uax41:Unicode5.2
+        uax41:Unicode6.0
+        uax41:Unicode6.1
+        uax41:Unicode6.2
+        uax41:Unicode6.3
+        uax41:Unicode7.0
+        uax41:Unicode8.0
+        uax41:Unicode9.0
+        uax41:Unicode10.0
+        uax41:Unicode11.0
+        uax41:Unicode12.0
+        uax41:Unicode12.1
+        uax41:Unicode13.0
+        uax41:Unicode14.0
+        uax41:Unicode15.0
+        uax41:Unicode15.1
+        uax41:Unicode16.0
+        uax41:Unicode17.0
+        uax41:Unicode18.0
+        uax41:Unihan
+        uax41:UTC
+        uax41:UTN5
+        uax41:UTN43
+        uax41:UTN45
+        uax41:UTN50
+        uax41:UTN54
+        uax41:UTR17
+        uax41:UTR23
+        uax41:UTR25
+        uax41:UTR33
+        uax41:UTR36
+        uax41:UTR53
+        uax41:UTR54
+        uax41:UTS6
+        uax41:UTS10
+        uax41:UTS18
+        uax41:UTS22
+        uax41:UTS35
+        uax41:UTS37
+        uax41:UTS39
+        uax41:UTS46
+        uax41:UTS51
+        uax41:UTS55
+        uax41:UTS58
+        uax41:UTS61
+        uax41:Versions
+        uax41:ISO10646
+        uax41:CharMod
+        uax41:CSS3Writing
+        uax41:HTML5
+        uax41:IDNA2008
+        uax41:ISO15924
+        uax41:ISO19757
+        uax41:JIS
+        uax41:KSX1026
+        uax41:XML
+        uax41:CharLint
+        uax41:CharMatch
+        uax41:CharNorm
+        uax41:JLREQ
+        uax41:Knuth78
+        uax41:Suign98
+        uax41:TeX
+        uax41:UnicodeXML
+        )
+    ] .
+
+uax41:ReferenceHeading a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "reference heading"@en ;
+    rdfs:comment "One of the three numbered headings under which revision 38 lists common references. A heading is an abstract individual, not a publication."@en ;
+    cov:clauseNumber "1-references-to-publications-by-the-unicode-consortium" ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:oneOf ( uax41:headingConsortium uax41:headingOtherStandards uax41:headingOther )
+    ] .
+
+uax41:listedUnder a owl:ObjectProperty ;
+    rdfs:label "listed under"@en ;
+    rdfs:domain uax41:CommonReference ;
+    rdfs:range uax41:ReferenceHeading ;
+    rdfs:comment "The heading under which a common reference is listed. An entry may be listed under more than one heading, so this property is not functional. This edition lists each key once."@en ;
+    cov:clauseNumber "1-references-to-publications-by-the-unicode-consortium" .
+
+uax41:CommonReference rdfs:subClassOf [
+    a owl:Restriction ;
+    owl:onProperty uax41:listedUnder ;
+    owl:minCardinality "1"^^xsd:nonNegativeInteger
+] .
+
+uax41:namesLatestLocator a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "names latest locator"@en ;
+    rdfs:domain uax41:CommonReference ;
+    rdfs:range xsd:boolean ;
+    rdfs:comment "True when the entry gives a latest-version locator."@en .
+
+uax41:namesUnicode18Locator a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "names Unicode 18 locator"@en ;
+    rdfs:domain uax41:CommonReference ;
+    rdfs:range xsd:boolean ;
+    rdfs:comment "True when the entry gives a Version 18.0 locator."@en .
+
+[] a owl:AllDifferent ;
+    owl:members (
+        uax41:headingConsortium
+        uax41:headingOtherStandards
+        uax41:headingOther
+    ) .
+
+[] a owl:AllDifferent ;
+    owl:members (
+        uax41:Blocks
+        uax41:Charts
+        uax41:Charts14
+        uax41:Charts15
+        uax41:Charts29
+        uax41:CJKRadicals
+        uax41:CLDR
+        uax41:Code9
+        uax41:Code14
+        uax41:Corrections
+        uax41:Corrigendum1
+        uax41:Corrigendum2
+        uax41:Corrigendum3
+        uax41:Corrigendum4
+        uax41:Corrigendum5
+        uax41:Corrigendum6
+        uax41:Corrigendum7
+        uax41:Corrigendum8
+        uax41:Corrigendum9
+        uax41:Data9
+        uax41:Data11
+        uax41:Data14
+        uax41:Data14Derived
+        uax41:Data24
+        uax41:Data34
+        uax41:Data45
+        uax41:Data50
+        uax41:Data51
+        uax41:DataProv
+        uax41:Demo9
+        uax41:Props
+        uax41:EquivalentUnifiedIdeograph
+        uax41:Errata
+        uax41:Exclusions
+        uax41:FAQ
+        uax41:Feedback
+        uax41:Glossary
+        uax41:Glyphs45
+        uax41:HangulST
+        uax41:NormProps
+        uax41:Policies
+        uax41:Props0
+        uax41:PropValue
+        uax41:Reports
+        uax41:RSChart45
+        uax41:Stability
+        uax41:StandardizedVariants
+        uax41:Tests9
+        uax41:Tests14
+        uax41:Tests15
+        uax41:Tests29
+        uax41:UAX9
+        uax41:UAX11
+        uax41:UAX14
+        uax41:UAX15
+        uax41:UAX24
+        uax41:UAX29
+        uax41:UAX31
+        uax41:UAX34
+        uax41:UAX38
+        uax41:UAX41
+        uax41:UAX42
+        uax41:UAX44
+        uax41:UAX45
+        uax41:UAX50
+        uax41:UAX53
+        uax41:UAX57
+        uax41:UAX60
+        uax41:UCD
+        uax41:Unicode
+        uax41:Unicode3.0
+        uax41:Unicode3.1
+        uax41:Unicode3.2
+        uax41:Unicode4.0
+        uax41:Unicode4.0.1
+        uax41:Unicode4.1
+        uax41:Unicode5.0
+        uax41:Unicode5.1
+        uax41:Unicode5.2
+        uax41:Unicode6.0
+        uax41:Unicode6.1
+        uax41:Unicode6.2
+        uax41:Unicode6.3
+        uax41:Unicode7.0
+        uax41:Unicode8.0
+        uax41:Unicode9.0
+        uax41:Unicode10.0
+        uax41:Unicode11.0
+        uax41:Unicode12.0
+        uax41:Unicode12.1
+        uax41:Unicode13.0
+        uax41:Unicode14.0
+        uax41:Unicode15.0
+        uax41:Unicode15.1
+        uax41:Unicode16.0
+        uax41:Unicode17.0
+        uax41:Unicode18.0
+        uax41:Unihan
+        uax41:UTC
+        uax41:UTN5
+        uax41:UTN43
+        uax41:UTN45
+        uax41:UTN50
+        uax41:UTN54
+        uax41:UTR17
+        uax41:UTR23
+        uax41:UTR25
+        uax41:UTR33
+        uax41:UTR36
+        uax41:UTR53
+        uax41:UTR54
+        uax41:UTS6
+        uax41:UTS10
+        uax41:UTS18
+        uax41:UTS22
+        uax41:UTS35
+        uax41:UTS37
+        uax41:UTS39
+        uax41:UTS46
+        uax41:UTS51
+        uax41:UTS55
+        uax41:UTS58
+        uax41:UTS61
+        uax41:Versions
+        uax41:ISO10646
+        uax41:CharMod
+        uax41:CSS3Writing
+        uax41:HTML5
+        uax41:IDNA2008
+        uax41:ISO15924
+        uax41:ISO19757
+        uax41:JIS
+        uax41:KSX1026
+        uax41:XML
+        uax41:CharLint
+        uax41:CharMatch
+        uax41:CharNorm
+        uax41:JLREQ
+        uax41:Knuth78
+        uax41:Suign98
+        uax41:TeX
+        uax41:UnicodeXML
+    ) .

@@ -6,4 +6,34 @@
 
 <https://hiltonroscoe.com/ns/gufo/uax41#clauses> a owl:Ontology ;
     dc:title "gUFO-UAX 41 clause manifest"@en ;
-    rdfs:comment "Leaf-clause enumeration. Numbers and headings only. No leaves yet. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology."@en .
+    rdfs:comment "Leaf-clause enumeration for the pinned UAX #41 revision 38. Numbers and headings only. Summary, Status, Contents, and the title headings are front matter and are not leaves. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology."@en .
+
+uax41:Clause-common-references-for-unicode-standard-annexes a cov:Clause ;
+    cov:clauseNumber "common-references-for-unicode-standard-annexes" ;
+    cov:clauseTitle "Common References for Unicode Standard Annexes" ;
+    cov:isLeaf false ;
+    cov:isNormative true .
+
+uax41:Clause-1-references-to-publications-by-the-unicode-consortium a cov:Clause ;
+    cov:clauseNumber "1-references-to-publications-by-the-unicode-consortium" ;
+    cov:clauseTitle "1 References to Publications by the Unicode Consortium" ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause uax41:Clause-common-references-for-unicode-standard-annexes .
+
+uax41:Clause-2-references-to-other-standards a cov:Clause ;
+    cov:clauseNumber "2-references-to-other-standards" ;
+    cov:clauseTitle "2 References to Other Standards" ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause uax41:Clause-common-references-for-unicode-standard-annexes .
+
+uax41:Clause-3-other-references a cov:Clause ;
+    cov:clauseNumber "3-other-references" ;
+    cov:clauseTitle "3 Other References" ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause uax41:Clause-common-references-for-unicode-standard-annexes .

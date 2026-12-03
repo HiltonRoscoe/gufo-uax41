@@ -18,6 +18,7 @@ import org.junit.jupiter.api.Test;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
 import java.util.regex.Pattern;
@@ -27,8 +28,9 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 /**
- * Phase 1. The spine declares no domain class.
- * The catalog {@code cq/foundational-cq.ttl} is the question list the gate runs.
+ * Spine plus the common-references module.
+ * The spine files declare no domain class.
+ * The catalog files under {@code cq/} are the question list the gate runs.
  * A pinned edition in {@code references/} is re-extracted and compared with
  * {@code ontology/extracted-manifest.txt} and {@code ontology/provisions.tsv}.
  */
@@ -36,6 +38,7 @@ class FoundationalGateTest {
 
     private static final String NS = "https://hiltonroscoe.com/ns/gufo/uax41#";
     private static final String MARKUP = "https://hiltonroscoe.com/ns/gufo/markup#";
+    private static final String CATALOG = NS + "common-references";
     private static final Path ROOT = Path.of(System.getProperty("project.root", ".")).toAbsolutePath();
     private static final Pattern LEAF = Pattern.compile("isLeaf(?:\\s*>)?\\s+true");
     private static final ProvisionExtractor.Conformance CONFORMANCE =
@@ -45,18 +48,26 @@ class FoundationalGateTest {
 
     @Test
     void spinePassesTheGlobalGate() throws Exception {
-        var files = List.of(
+        var spine = List.of(
                 ROOT.resolve("ontology/foundational.ttl"),
                 ROOT.resolve("ontology/foundational-abox.ttl"));
+        var files = List.of(
+                ROOT.resolve("ontology/foundational.ttl"),
+                ROOT.resolve("ontology/foundational-abox.ttl"),
+                ROOT.resolve("ontology/common-references.ttl"),
+                ROOT.resolve("ontology/common-references-abox.ttl"));
         assertEquals(0, PublicationTransform.countSpecQuotes(NS + "specQuote", files));
-        assertEquals(0, domainClassCount(files));
+        assertEquals(0, domainClassCount(spine));
 
         for (var relative : List.of(
                 "ontology/foundational.ttl",
                 "ontology/foundational-abox.ttl",
+                "ontology/common-references.ttl",
+                "ontology/common-references-abox.ttl",
                 "ontology/clauses.ttl",
                 "ontology/coverage.ttl",
-                "cq/foundational-cq.ttl")) {
+                "cq/foundational-cq.ttl",
+                "cq/common-references-cq.ttl")) {
             var text = Files.readString(ROOT.resolve(relative), StandardCharsets.UTF_8);
             assertFalse(text.contains("uax41:Document"), relative);
         }
@@ -76,11 +87,15 @@ class FoundationalGateTest {
         assertEquals(readIfExists(ROOT.resolve("ontology/provisions.tsv")), provisions,
                 "ontology/provisions.tsv");
 
-        var catalog = ROOT.resolve("cq/foundational-cq.ttl");
-        var cqs = CqCatalog.read(catalog);
+        var cqs = new ArrayList<CqSpec>();
+        cqs.addAll(CqCatalog.read(ROOT.resolve("cq/foundational-cq.ttl")));
+        cqs.addAll(CqCatalog.read(ROOT.resolve("cq/common-references-cq.ttl")));
         var ids = cqs.stream().map(CqSpec::id).toList();
         assertTrue(ids.contains("imports-gufo"), ids.toString());
         assertTrue(ids.contains("imports-markup"), ids.toString());
+        assertTrue(ids.contains("common-reference-count"), ids.toString());
+        assertTrue(ids.contains("reference-outside-the-catalog"), ids.toString());
+        assertTrue(ids.contains("fourth-heading"), ids.toString());
         var openWorld = cqs.stream().filter(CqSpec::openWorldNegative).map(CqSpec::id).toList();
         assertTrue(openWorld.isEmpty(), "open-world negative does not count: " + openWorld);
 
@@ -96,7 +111,8 @@ class FoundationalGateTest {
                 ROOT.resolve("ontology/provisions.tsv"));
         var gate = new Gate(NS, files, List.of(
                 new SupportOntology(Bundled.GUFO_IRI, Bundled.gufoOntology()),
-                new SupportOntology(MARKUP, markup)),
+                new SupportOntology(MARKUP, markup),
+                new SupportOntology(CATALOG, ROOT.resolve("ontology/common-references.ttl"))),
                 List.of(Bundled.gufoShapes()), cqs, coverage);
         var result = gate.run();
         assertTrue(result.passed(), result.report());

@@ -1,6 +1,7 @@
 {
   "title": "UAX 41",
   "modules": {
-    "foundational": "foundational.ttl"
+    "foundational": "foundational.ttl",
+    "common-references": "common-references.ttl"
   }
 }
